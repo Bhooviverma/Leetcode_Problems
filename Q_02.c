@@ -41,6 +41,5 @@ struct ListNode* addTwoNumbers(struct ListNode* l1, struct ListNode* l2) {
             ptr = new;
         }
     }
-
     return first;
 }
