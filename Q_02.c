@@ -26,7 +26,6 @@ struct ListNode* addTwoNumbers(struct ListNode* l1, struct ListNode* l2) {
             sum += l2->val;
             l2 = l2->next;
         }
-
         carry = sum / 10;
 
         new = (struct ListNode*)malloc(sizeof(struct ListNode));
