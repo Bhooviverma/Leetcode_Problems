@@ -10,7 +10,6 @@ struct ListNode* addTwoNumbers(struct ListNode* l1, struct ListNode* l2) {
     struct ListNode *first = NULL;   // head of result
     struct ListNode *ptr = NULL;     // tail pointer
     struct ListNode *new;            // new node
-    
     int sum, carry = 0;
 
     while (l1 != NULL || l2 != NULL || carry != 0) {
